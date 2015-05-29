@@ -21,6 +21,9 @@ Some dictionaries will be precompiled in the aruco module. Right now, I have inc
 I have also included methods for drawing marker and boards, for drawing detected markers in an image, draw axis from pose estimation, etc.
 Some basic samples have been also included. The samples that include pose estimation are based on the aruco library test videos, so the camera parameters and board parameters are hardcoded. This should be changed in the future.
 
+During the process, one opencv bug has been fixed: https://github.com/Itseez/opencv/pull/4071
+
+
 Stage 1 TODOs:
 - Clean code, revise style, add more comments, add documentation, add more cv_assets(), ...
 - Add tests
