@@ -1,3 +1,5 @@
+- Fix middle bit bug during marker identification
+
 
 ***
 ###  Charuco Project Status. Week #1
