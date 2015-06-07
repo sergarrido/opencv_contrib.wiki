@@ -35,6 +35,8 @@ Stage 1 TODOs:
 - Add method for ditionary generation
 
 ***
+Comments:
+Prasanna: Good Progress!
 ###  ChArUco Project Starting Point
 _May 10, 2015_
 
