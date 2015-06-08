@@ -1,4 +1,30 @@
-- Fix middle bit bug during marker identification
+***
+###  Charuco Project Status. Week #2
+_Jun 8, 2015_
+
+This week, I have been making some changes to the Aruco integration, cleaning code, etc.
+List of things that have been done:
+- Custom dictionaries are disabled by now to make interface simpler. Right now only predefined dictionaries are allowerd
+- Board class has been simplified.
+- Function to perform camera calibration with aruco markers
+- Fix middle bit bug during marker decodification
+- Add doxygen comments
+- Rejected candidates are now returned for further processing
+- Revise and clean code, add comments, etc.
+- Other minor changes in interface and functionalities.
+
+After a conversation with Prasanna, he suggested some new ideas:
+- Define a class to store all the marker detection parameters. This parameters should be easily modified in the samples program without recompiling, for instance parsing them in a xml/yml file.
+- Create samples to test corner jittering and time performance, so we can compare chessboard detection with aruco and charuco detections.
+
+During next week, I want to finish the remaining TODOs of Stage 1 and start with the Charuco boards (Stage 2).
+
+Stage 1 TODOs:
+- Jittering and performance sample.
+- DetectorParameter class to specify marker detection parameters.
+- Add tests
+- Improve current samples with xml/yml support for camera parameters.
+- Add more predefined dictionaries
 
 
 ***
