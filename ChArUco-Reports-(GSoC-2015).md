@@ -1,3 +1,25 @@
+SCHEDULE:
+
+    +-------------------+---------+-----------------------------------------+
+    |  Date interval    | # Days  |               Activities                |
+    +-------------------+---------+-----------------------------------------+
+    |--- Community Bounding Period ---                                      |
+    | [27 Apr – 25 May] |      28 | Discuss Project                         |
+    +-------------------+---------+-----------------------------------------+
+    |--- First Part ---                                                     |
+    | [25 May – 8 Jun]  |      14 | Marker and Board detection              |
+    | [8 Jun – 22 Jun]  |      14 | Charuco Board detection and calibration |
+    | [22 Jun – 26 Jun] |       4 | Test, clean code, and create first PR   |
+    | [26 Jun – 3 Jul]  |       7 | Mid-term evaluation                     |
+    +-------------------+---------+-----------------------------------------+
+    |--- Second Part ---                                                    |
+    | [3 Jul – 13 Jul]  |      10 | Implement re-find strategy              |
+    | [13 Jul – 27 Jul] |      14 | Super-Charuco markers detection         |
+    | [27 Jul – 10 Aug] |      14 | Automatic calibration program           |
+    | [10 Aug – 21 Aug] |      11 | Fix bugs, clean code, etc, last PR.     |
+    | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
+    +-------------------+---------+-----------------------------------------+
+
 ***
 ###  Charuco Project Status. Week #2
 _Jun 8, 2015_
