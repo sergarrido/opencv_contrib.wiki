@@ -20,6 +20,38 @@
     +-------------------+---------+-----------------------------------------+
 
 ***
+###  Charuco Project Status. Week #3
+_Jun 14, 2015_
+
+This week, I have been finishing some of the remaining features from previous weeks, making some changes proposed by Prasanna and, also, I have started with the Charuco Board functionalities.
+
+Main changes during this week:
+- A DetectorParameters class has been created including all the parameters for the marker detection process.
+- The samples has been improved. Now camera parameters can be specify in a xml/yml file, in the same format produced by the opencv calibrateCamera sample. The marker detection parameters can also be specified in file.
+- Added the datatypes GridBoard and CharucoBoard, which are derived from Board class, and represent specific types of boards.
+- Added the functionalities to create a CharucoBoard board object and drawing it for printing.
+- The dictionary representation has been changed to a simpler and faster one.
+- The code style has been revised and corrected in all files.
+- Other minor changes in interface, bug correction, etc
+
+During the next week, I want to:
+- Implement the functionalities for Charuco board detection and calibration.
+- Create the sample to compare jittering and performance.
+- Start creating tests.
+
+Aruco TODOs:
+- Add tests
+- Add more predefined dictionaries
+
+Charuco TODOs:
+- Pose estimation using Charuco Boards
+- Calibration using Charuco Boards
+- Jittering and performance sample
+- Create Charuco specific samples
+- Add tests
+
+
+***
 ###  Charuco Project Status. Week #2
 _Jun 8, 2015_
 
