@@ -19,6 +19,44 @@
     | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
     +-------------------+---------+-----------------------------------------+
 
+
+***
+###  Charuco Project Status. Week #4
+_Jun 22, 2015_
+
+This week, I have implemented the functionalities for pose estimation and camera calibration using Charuco boards, including the respetive samples.
+
+One of the main step is the interpolation of the Charuco corners from the marker corners. Right now we consider 3 different alternatives:
+- Using a global homography from all marker corners.
+- Using a local homography, so that the interpolation of each Charuco corner is only based on the surrounding markers.
+- Doing an approximated calibration using the marker corners, and then reproject the Charuco corners to the image.
+
+The main difference of each posibility is how the image distortion is handle. I need to keep testing to decide which alternative is better.
+
+I have also recorded some videos to show examples of the current status of the project:
+- Single markers detection and pose estimation:
+http://youtu.be/prVkGaFWoIY
+- Grid Board detection and pose estimation:
+http://youtu.be/vAu2WyJz4Eg
+- Charuco Board detection and pose estimation (using approximated calibration):
+http://youtu.be/Ka0G3e7hHHI
+- Comparison betweeen the three interpolation alternatives:
+http://youtu.be/QKR9rJqTL-A
+
+
+Main changes during this week:
+- Charuco pose estimation
+- Charuco calibration
+- Three alternatives for Charuco corners interpolation
+- Create samples to draw boards for printing (grid and charuco boards)
+
+Main TODOs for next week:
+- Jittering and performance samples
+- Add tests
+- Try new cameras with different distortions
+- Create Midterm PR
+
+
 ***
 ###  Charuco Project Status. Week #3
 _Jun 14, 2015_
