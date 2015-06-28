@@ -21,6 +21,42 @@
 
 
 ***
+###  Charuco Project Status. Week #5
+_Jun 28, 2015_
+
+Hi,
+ this week I have done several tests to evaluate the detection of Charuco corners.
+I have tried with different cameras (with different distortion) to study how the system manages distortion and what is the best method for interpolating Charuco corners.
+
+The main conclusion is that the method based on global homography does not handle distortion well (this was expected). The other two alternatives (local homography and approximated calibration) are very similar and work quite well, with a jitter below 0.05 pixels in general.
+
+Also, I have been testing the time performance. For instance, using a single core of an Intel i3, the system takes about 15-20 ms/frame to detect Charuco corners. Paralelization to speed up the process would be interesting in the future.
+
+A PR to the Itseez/opencv_contrib repository has been done for the Midterm evaluation:
+https://github.com/Itseez/opencv_contrib/pull/285
+
+Main changes during this week:
+- Charuco corner jitter experiments
+- Charuco corner detection time experiments
+- First tests implemented
+- Smarter corner detection: only corners near detected markers are considered.
+- Midterm PR.
+- Midterm evaluation.
+- Fix compilation in windows.
+- Other minor improvements and bugs fixed
+
+Main TODOs for next week:
+- Set default method for interpolation in Charuco part
+- Do more time performance experiments
+- Implement more tests
+- Evaluate detection with moving camera
+- Try to get fish-eye lens to make more evaluations
+- Start writing tutorials
+- Start with "Super-Charuco" marker detection.
+
+
+
+***
 ###  Charuco Project Status. Week #4
 _Jun 22, 2015_
 
