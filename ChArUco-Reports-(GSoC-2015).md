@@ -19,13 +19,37 @@
     | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
     +-------------------+---------+-----------------------------------------+
 
+***
+###  Charuco Project Status. Week #6
+_Jul 5, 2015_
+
+This week I have implemented a "refind strategy" to detect missing markers based on those already detected. 
+I have also done more timing tests and we have concluded the process needs to be faster.
+Other minor changes and more tests have been implemented.
+
+Main changes during this week:
+- Unify interpolation methods for charuco corners in a single function
+- Implement refind strategy
+- More time performance evaluations
+- Start planning moving-camera evaluations (with a robotic arm)
+- Find fish-eye lens for tests
+- More code tests implemented
+
+
+Main TODOs for next week:
+- Start with Charuco Markers
+- Write tutorials
+- Implement more tests
+- Analyze times per step and try to optimize
+- Continue planning moving-camera and fish-eye tests
+
+
 
 ***
 ###  Charuco Project Status. Week #5
 _Jun 28, 2015_
 
-Hi,
- this week I have done several tests to evaluate the detection of Charuco corners.
+This week I have done several tests to evaluate the detection of Charuco corners.
 I have tried with different cameras (with different distortion) to study how the system manages distortion and what is the best method for interpolating Charuco corners.
 
 The main conclusion is that the method based on global homography does not handle distortion well (this was expected). The other two alternatives (local homography and approximated calibration) are very similar and work quite well, with a jitter below 0.05 pixels in general.
