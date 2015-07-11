@@ -1,10 +1,16 @@
 ### Remaining Weeks:
 [13 Jul - 19 Jul] - Finish Super-ChArUco. planning robot tests, tutorials
+
 [20 Jul - 26 Jul] - Finish tutorials. FishEye detection, planning robot tests.
+
 [27 Jul -  2 Aug] - Finish Planning robot tests. More unit tests. Speed up and paralelization.
+
 [ 3 Aug -  9 Aug] - Finish unit tests. Do Robot tests. More speed up and paralelization.
+
 [10 Aug - 16 Aug] - Finish speed up and paralelization. Analyze robot tests. 
+
 [17 Aug - 23 Aug] - Final clean, revise, fix bugs, etc
+
 [24 Aug - 28 Aug] - Final evaluation, video
 
 
