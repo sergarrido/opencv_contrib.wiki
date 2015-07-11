@@ -9,7 +9,7 @@
 
 [10 Aug - 16 Aug] - Finish speed up and paralelization. Analyze robot tests. 
 
-[17 Aug - 23 Aug] - Final clean, revise, fix bugs, etc
+[17 Aug - 23 Aug] - Final clean, revise, etc
 
 [24 Aug - 28 Aug] - Final evaluation, video
 
