@@ -38,6 +38,7 @@
 ***
 ###  Charuco Project Status. Week #7
 _Jul 13, 2015_
+
 This week I have started with the Charuco Diamond markers. I have also analyzed in more detail the marker detection times to look for bottlenecks and possible improvements.
 
 
