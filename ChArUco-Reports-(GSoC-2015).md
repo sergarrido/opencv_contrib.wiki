@@ -1,5 +1,5 @@
 ### Remaining Weeks:
-[13 Jul - 19 Jul] - Finish Super-ChArUco. planning robot tests, tutorials
+[13 Jul - 19 Jul] - Finish Charuco Diamond. planning robot tests, tutorials
 
 [20 Jul - 26 Jul] - Finish tutorials. FishEye detection, planning robot tests.
 
@@ -29,7 +29,7 @@
     +-------------------+---------+-----------------------------------------+
     |--- Second Part ---                                                    |
     | [3 Jul – 13 Jul]  |      10 | Implement re-find strategy              |
-    | [13 Jul – 27 Jul] |      14 | Super-Charuco markers detection         |
+    | [13 Jul – 27 Jul] |      14 | Charuco Diamons detection               |
     | [27 Jul – 10 Aug] |      14 | Automatic calibration program           |
     | [10 Aug – 21 Aug] |      11 | Fix bugs, clean code, etc, last PR.     |
     | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
