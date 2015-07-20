@@ -35,6 +35,24 @@
     | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
     +-------------------+---------+-----------------------------------------+
 
+
+***
+###  Charuco Project Status. Week #7
+_Jul 20, 2015_
+
+This week I have been working on:
+
+- Fixing Charuco Diamond problems
+- Writing tutorials for the module
+
+The Charuco Diamond still needs some improvements.
+
+Main TODOs for next week:
+- Finish tutorials
+- Do fisheye tests
+- Movement tests
+
+
 ***
 ###  Charuco Project Status. Week #7
 _Jul 13, 2015_
