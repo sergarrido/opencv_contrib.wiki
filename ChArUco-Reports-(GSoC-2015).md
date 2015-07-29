@@ -37,7 +37,7 @@
 
 
 ***
-###  Charuco Project Status. Week #8
+###  Charuco Project Status. Week #9
 _Jul 29, 2015_
 
 This week I have been working on:
@@ -54,7 +54,7 @@ Main TODOs for next week:
 
 
 ***
-###  Charuco Project Status. Week #7
+###  Charuco Project Status. Week #8
 _Jul 20, 2015_
 
 This week I have been working on:
