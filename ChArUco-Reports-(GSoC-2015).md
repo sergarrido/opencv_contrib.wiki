@@ -37,6 +37,23 @@
 
 
 ***
+###  Charuco Project Status. Week #8
+_Jul 29, 2015_
+
+This week I have been working on:
+
+- Finish ChArUco Diamond (previously known as Super-ChArUco markers) detection. Performance has been increased and some bugs corrected. The cpp sample including an example to use one of the diamond id as a indicator of marker scale.
+- Tutorials have been finished too.
+- I have also worked on detecting markers in high distorted images. With the fisheye len I am using, the detection is working without problem with the same standard parameters, although the degree of distortion is not too high.
+- I have also tested with higher degrees of distortion producing it synthetically. In this case the detection rate is degraded because errors occur in the bit extraction step. Thus, I have implemented a special bit extraction process to deal with this problem. However, also it shows some improvements, the results are not really remarkable.
+
+Main TODOs for next week:
+- Start speed up and paralelization
+- Do tests with moving camera
+- Continue with unit tests
+
+
+***
 ###  Charuco Project Status. Week #7
 _Jul 20, 2015_
 
