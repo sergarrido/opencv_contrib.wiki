@@ -1,7 +1,4 @@
 ### Remaining Weeks:
-[13 Jul - 19 Jul] - Finish Charuco Diamond. planning robot tests, tutorials
-
-[20 Jul - 26 Jul] - Finish tutorials. FishEye detection, planning robot tests.
 
 [27 Jul -  2 Aug] - Finish Planning robot tests. More unit tests. Speed up and paralelization.
 
