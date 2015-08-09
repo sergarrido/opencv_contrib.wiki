@@ -1,7 +1,5 @@
 ### Remaining Weeks:
 
-[27 Jul -  2 Aug] - Finish Planning robot tests. More unit tests. Speed up and paralelization.
-
 [ 3 Aug -  9 Aug] - Finish unit tests. Do Robot tests. More speed up and paralelization.
 
 [10 Aug - 16 Aug] - Finish speed up and paralelization. Analyze robot tests. 
