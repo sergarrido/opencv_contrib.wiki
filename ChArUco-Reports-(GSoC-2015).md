@@ -1,7 +1,5 @@
 ### Remaining Weeks:
 
-[ 3 Aug -  9 Aug] - Finish unit tests. Do Robot tests. More speed up and paralelization.
-
 [10 Aug - 16 Aug] - Finish speed up and paralelization. Analyze robot tests. 
 
 [17 Aug - 23 Aug] - Final clean, revise, etc
@@ -29,6 +27,38 @@
     | [10 Aug – 21 Aug] |      11 | Fix bugs, clean code, etc, last PR.     |
     | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
     +-------------------+---------+-----------------------------------------+
+
+
+***
+###  Charuco Project Status. Weeks #10 and #11
+_Aug 11, 2015_
+
+This is the report for the last two weeks.
+
+Main changes:
+
+- I have been working on speeding up the and paralelizing most of the functionalities. The performance improvements are quite significant. 
+This is a performance report with the results before and after the changes:
+https://docs.google.com/document/d/1ifhMa1JS8nImcI4Ebd4xQdfmI27DljA-mG-_ylTcArs/
+Diamond marker detection still need to be improved.
+
+The paralelization is right now implemented using OpenMP. It should be adapted to cv_paralel_for.
+
+- ArUco and Charuco detection have been tested using an ABB robotic arm to evaluate the detection under different camera velocities.
+Sample video recorded during one test:
+https://www.youtube.com/watch?v=ICGMUmEc4F4
+Results report:
+https://docs.google.com/document/d/1LeFxebP_o67ITpaJ0La4a2tsJc4H7W_ew_9ldST-c6s
+
+In general, the error in comparison to the ground truth trajectories are quite good (below 1 mm). The Charuco boards obtain better results that standard aruco boards.
+For the higher velocities, marker are hardly detected due to the high degree of blurring.
+
+- The dictionary part of the code has been modified in order to allow both, predefined and user-generated dictionaries.
+
+Main TODOs for next week:
+- Speed up diamond detection
+- Adapt paralization to cv_paralel_for
+- Finish unit tests
 
 
 ***
