@@ -1,7 +1,5 @@
 ### Remaining Weeks:
 
-[10 Aug - 16 Aug] - Finish speed up and paralelization. Analyze robot tests. 
-
 [17 Aug - 23 Aug] - Final clean, revise, etc
 
 [24 Aug - 28 Aug] - Final evaluation, video
@@ -27,6 +25,22 @@
     | [10 Aug – 21 Aug] |      11 | Fix bugs, clean code, etc, last PR.     |
     | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
     +-------------------+---------+-----------------------------------------+
+
+***
+###  Charuco Project Status. Week #12
+_Aug 17, 2015_
+
+Main changes during this week:
+
+- The detection performance for Charuco Diamond markers has been improved considerably with the new implementation.
+(See last plot in https://docs.google.com/document/d/1ifhMa1JS8nImcI4Ebd4xQdfmI27DljA-mG-_ylTcArs/)
+
+- The parallelized implementation has been adapted from OpenMP to cv::parallel_for_
+
+- Unit tests have been finished.
+
+There are about 10 days until the end of the GSoC. In these days I will be working on completing and finishing tutorials, code comments, code style, fixing warnings, etc. In short, I will work in getting everything ready for the final PR.
+I will also make the demo video for OpenCV GSoC 2015 Movie.
 
 
 ***
