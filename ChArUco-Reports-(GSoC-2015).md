@@ -1,30 +1,35 @@
-### Remaining Weeks:
+***
+###  Charuco Project Status. Week #12
+_Aug 23, 2015_
 
-[17 Aug - 23 Aug] - Final clean, revise, etc
+This week I have been working on finishing the project: revising code, documentation, style, etc.
 
-[24 Aug - 28 Aug] - Final evaluation, video
+I have already submitted the final evaluation questionnaire and I have done the final PR to opencv_contrib here:
 
+https://github.com/Itseez/opencv_contrib/pull/346
 
-### Schedule:
-    +-------------------+---------+-----------------------------------------+
-    |  Date interval    | # Days  |               Activities                |
-    +-------------------+---------+-----------------------------------------+
-    |--- Community Bounding Period ---                                      |
-    | [27 Apr – 25 May] |      28 | Discuss Project                         |
-    +-------------------+---------+-----------------------------------------+
-    |--- First Part ---                                                     |
-    | [25 May – 8 Jun]  |      14 | Marker and Board detection              |
-    | [8 Jun – 22 Jun]  |      14 | Charuco Board detection and calibration |
-    | [22 Jun – 26 Jun] |       4 | Test, clean code, and create first PR   |
-    | [26 Jun – 3 Jul]  |       7 | Mid-term evaluation                     |
-    +-------------------+---------+-----------------------------------------+
-    |--- Second Part ---                                                    |
-    | [3 Jul – 13 Jul]  |      10 | Implement re-find strategy              |
-    | [13 Jul – 27 Jul] |      14 | Charuco Diamons detection               |
-    | [27 Jul – 10 Aug] |      14 | Automatic calibration program           |
-    | [10 Aug – 21 Aug] |      11 | Fix bugs, clean code, etc, last PR.     |
-    | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
-    +-------------------+---------+-----------------------------------------+
+I have also recorded a demo video:
+
+http://youtu.be/f1LCDsPjobo
+
+As a summary of the project, I have implemented the aruco module for OpenCV. This module is a reimplementation of the ArUco library although it includes some new features such as the Charuco boards.
+
+The main functionalities of the module are:
+
+- Detection of square fiducial markers (aka augmented reality markers).
+- Pose estimation from single markers and board/set of markers.
+- Detection of highly accurate Charuco corners (Chessboard + Aruco board).
+- Camera calibration using both, Aruco boards and Charuco boards.
+- Diamond marker detection (small 3x3 charuco boards).
+
+And it also includes:
+- Functions for visualization
+- Functions to create markers and boards images
+- Working samples
+- Doxygen documentation
+- Tutorials
+- Unit tests
+
 
 ***
 ###  Charuco Project Status. Week #12
@@ -355,3 +360,25 @@ The main stages of the project are:
 So we start with the first step, ArUco integration.
 
 ***
+
+### Schedule:
+    +-------------------+---------+-----------------------------------------+
+    |  Date interval    | # Days  |               Activities                |
+    +-------------------+---------+-----------------------------------------+
+    |--- Community Bounding Period ---                                      |
+    | [27 Apr – 25 May] |      28 | Discuss Project                         |
+    +-------------------+---------+-----------------------------------------+
+    |--- First Part ---                                                     |
+    | [25 May – 8 Jun]  |      14 | Marker and Board detection              |
+    | [8 Jun – 22 Jun]  |      14 | Charuco Board detection and calibration |
+    | [22 Jun – 26 Jun] |       4 | Test, clean code, and create first PR   |
+    | [26 Jun – 3 Jul]  |       7 | Mid-term evaluation                     |
+    +-------------------+---------+-----------------------------------------+
+    |--- Second Part ---                                                    |
+    | [3 Jul – 13 Jul]  |      10 | Implement re-find strategy              |
+    | [13 Jul – 27 Jul] |      14 | Charuco Diamons detection               |
+    | [27 Jul – 10 Aug] |      14 | Automatic calibration program           |
+    | [10 Aug – 21 Aug] |      11 | Fix bugs, clean code, etc, last PR.     |
+    | [21 Aug – 28 Aug] |       7 | Submit code and final evaluation        |
+    +-------------------+---------+-----------------------------------------+
+
